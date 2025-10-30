@@ -5,7 +5,7 @@
 
 import { Libro } from './libros.js';
 import{Usuario} from './usuario.js'
-
+import {UsuarioVip} from './usuarioVip.js'
 
 export class Mantenimieto{
      
@@ -13,7 +13,7 @@ export class Mantenimieto{
 
     #libros = [];
     #usuarios = [];
-    
+    #usuariosVip = []
     
     
     procesoPrestar() {
@@ -58,5 +58,13 @@ export class Mantenimieto{
 
     mostrarUsuarios() {
         console.log(this.#usuarios);
+    }
+
+    generaraUsuarioVip() {
+        let uVip = new UsuarioVip();
+        uVip.Nombre = prompt('nombre Usuario');
+        uVip.Edad = Number(prompt('edad'));
+        uVip.Telefono = prompt('telefono');
+        this.#usuariosVip.push(uVip);
     }
 }

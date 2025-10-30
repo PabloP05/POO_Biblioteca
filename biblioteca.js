@@ -16,6 +16,7 @@ do {
         "4 devolver libro \n" +
         "5 : mostrar libros \n" +
         "6 : mostrar usuarios \n" +
+        "7 : generar usuario vip \n"+
         "0 : SALIR"
     ));
 
@@ -40,6 +41,9 @@ do {
             break;
         case 6:
             mantener.mostrarUsuarios();
+            break;
+        case 7:
+            mantener.generaraUsuarioVip();
             break;
     }
 }while(opcion!=0)
